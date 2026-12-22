@@ -1,0 +1,30 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Product Catalog Dashboard\</title>
+  </head>
+  <body>
+    <h1>Product Catalog Dashboard</h1>
+
+    <label for="max-price-input">Maximum price:</label>
+    <input type="number" id="max-price-input" value="100" />
+
+    <button id="filter-submit-btn">Filter</button>
+
+    <h2>Dashboard Statistics</h2>
+
+    <p>Matching items: <span id="matching-count">0</span></p>
+
+    <p>Average price: <span id="avg-price-display">-</span></p>
+
+    <p>In stock: <span id="in-stock-count">0</span></p>
+
+    <h2>Catalog Results</h2>
+
+    <div id="catalog-results"></div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
