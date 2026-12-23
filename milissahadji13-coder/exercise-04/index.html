@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITC Product Catalog</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            margin: 0;
+            padding: 30px;
+            color: #222;
+        }
+
+        .dashboard {
+            max-width: 750px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        h1 {
+            color: #245b46;
+        }
+
+        input, button {
+            padding: 10px;
+            margin: 8px 0;
+            font-size: 16px;
+        }
+
+        button {
+            background: #245b46;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .metrics {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+
+        .metric {
+            background: #edf5f0;
+            padding: 15px;
+            border-radius: 8px;
+            flex: 1;
+            min-width: 130px;
+        }
+
+        .product {
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="dashboard">
+        <h1>Product Catalog Dashboard</h1>
+
+        <label for="max-price-input">Maximum price ($)</label>
+        <br>
+        <input
+            type="number"
+            id="max-price-input"
+            value="100"
+            min="0"
+        >
+
+        <button id="filter-submit-btn">Filter</button>
+
+        <div class="metrics">
+            <div class="metric">
+                <p>Matching Items</p>
+                <h2 id="matching-count">0</h2>
+            </div>
+
+            <div class="metric">
+                <p>Average Price</p>
+                <h2 id="avg-price-display">_</h2>
+            </div>
+
+            <div class="metric">
+                <p>In Stock</p>
+                <h2 id="in-stock-count">0</h2>
+            </div>
+        </div>
+
+        <h2>Catalog Results</h2>
+        <div id="catalog-results"></div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
